@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.JPlayer" parent="android:Theme.Material.NoActionBar" />
+</resources>
